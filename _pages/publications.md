@@ -13,27 +13,27 @@ permalink: /publications/
 
 ## Journal Articles
 
-{% for publi in site.data.publist %}{% if publi.type == "journal" %}
-  {{ publi.title }} <br />
+{% assign items = site.data.publist | where: "type", "journal" %}{% assign n = items.size %}{% for publi in items %}
+  ({{ n | minus: forloop.index0 }}) {{ publi.title }} <br />
   <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
-{% endif %}{% endfor %}
+{% endfor %}
 
 ## Conference Proceedings
 
-{% for publi in site.data.publist %}{% if publi.type == "conference" %}
-  {{ publi.title }} <br />
+{% assign items = site.data.publist | where: "type", "conference" %}{% assign n = items.size %}{% for publi in items %}
+  ({{ n | minus: forloop.index0 }}) {{ publi.title }} <br />
   <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
-{% endif %}{% endfor %}
+{% endfor %}
 
 ## Working Papers and Preprints
 
-{% for publi in site.data.publist %}{% if publi.type == "working" %}
-  {{ publi.title }} <br />
+{% assign items = site.data.publist | where: "type", "working" %}{% assign n = items.size %}{% for publi in items %}
+  ({{ n | minus: forloop.index0 }}) {{ publi.title }} <br />
   <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
-{% endif %}{% endfor %}
+{% endfor %}
 
 ## Patents
 
