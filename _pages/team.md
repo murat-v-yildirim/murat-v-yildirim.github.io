@@ -261,7 +261,7 @@ Jump to [pi](#pi), [phd students](#phd-students), [master and bachelor students]
 <div class="col-sm-6 clearfix">
   {% if member.photo %}<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left" />{% endif %}
   <h4>{{ member.name }}</h4>
-  <i>{{ member.duration }} <br> Role: {{ member.info }}</i>
+  <i>{{ member.duration }} <br> Past Role: {{ member.info }}</i>
   <ul style="overflow: hidden">
 
   </ul>
