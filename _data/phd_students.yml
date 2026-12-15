@@ -1,12 +1,12 @@
 - name: Mohammad Badfar
-  photo:
+  photo: Badfar.jpg
   info: PhD Candidate, co-advised with Ratna Babu Chinnam
   email: mohammadbadfar@wayne.edu
   number_educ: 1
   education1: Focus Area - Adaptive AI for Condition-Based Maintenance, Attention-Based Maintenance Optimization, Battery and PV Prognostics, Transfer Learning
 
 - name: Iman Kazemian
-  photo: Iman.png
+  photo: Iman.jpg
   info: PhD Student, started Aug 2022
   email:
   number_educ: 3
@@ -24,7 +24,7 @@
   education3: BSc in Industrial Engineering, Middle East Technical University, Turkey
 
 - name: Beril Akkaya
-  photo:
+  photo: Beril.jpg
   info: PhD Student, started Winter 2025
   email:
   number_educ: 2
