@@ -36,8 +36,9 @@
   photo:
   info: PhD Student, started Winter 2025
   email:
-  number_educ: 0
-  education1:
+  number_educ: 2
+  education1: MSc in Industrial Engineering, Istanbul Technical University, Turkey
+  education2: BSc, Istanbul Technical University, Turkey
 
 - name: "This could be you !"
   photo: rock.jpg
