@@ -1,607 +1,386 @@
 # Generated from Murat Yildirim's CV (Dec 2026). type: journal | working | conference
-# Highlight cards: set highlight: 1 and give a description (image optional, from images/pubpic/)
 
 - title: "Condition-Based Maintenance of Degrading Assets under Intermittent Accessibility"
   type: working
-  image: 
-  description: ""
   authors: "M.C. Sahin, M. Yildirim, O.A. Kilic"
   link:
     url: https://arxiv.org/abs/2609.38474
     display: "arXiv preprint (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "A Sensor-Driven Optimization Framework for Asset Management in Energy Systems: Implications for Full and Partial Digital Transformation in Hydro Fleets"
   type: working
-  image: 
-  description: ""
   authors: "F. Fallahi, M. Yildirim, S. Zhao, F. Qiu"
   link:
     url: https://arxiv.org/abs/2504.15483
     display: "arXiv preprint (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Text Embedding Models can be Great Data Engineers"
   type: working
-  image: 
-  description: ""
   authors: "I. Kazemian, P. Ramanan, M. Yildirim"
   link:
     url: https://arxiv.org/abs/2505.14802
     display: "arXiv preprint (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Process Knowledge Driven Change Point Detection for Automated Calibration of Discrete Event Simulation Models Using Machine Learning"
   type: working
-  image: 
-  description: ""
   authors: "S. Yildirim, A. Murat, M. Yildirim, S. Arslanturk"
   link:
     url: https://arxiv.org/abs/2005.05385
     display: "arXiv preprint (2020)"
-  highlight: 0
-  news2: ""
 
 - title: "Constrained LLM-Guided Model Selection for Cross-Chemistry Early-Life Battery Prognostics"
   type: journal
-  image: 
-  description: ""
   authors: "H. Abbas, R.B. Chinnam, M. Yildirim"
   link:
     url: https://doi.org/10.3390/machines14111240
     display: "Machines 14(11) (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "Sensor-to-Schedule Decision-Making with Attention Mechanisms to Optimize Asset Management"
   type: journal
-  image: 
-  description: ""
   authors: "M. Badfar, I. Kazemian, M. Yildirim, R.B. Chinnam"
   link:
     url: 
     display: "Accepted, Nature Communications Engineering"
-  highlight: 0
-  news2: ""
 
 - title: "Attention is All You Need to Optimize Wind Farm Operations and Maintenance"
   type: journal
-  image: WindFarm.png
-  description: "Can attention networks replace hours of mixed-integer optimization? We embed wind farm O&M optimization models inside a multi-head attention network that returns feasible maintenance and crew schedules in seconds rather than hours, with strong solution quality and transfer across problem settings."
   authors: "I. Kazemian, M. Yildirim, P. Ramanan"
   link:
     url: https://arxiv.org/abs/2410.24052
     display: "Accepted, INFORMS Journal on Data Science"
-  highlight: 1
-  news2: "Second Place, IISE Energy Systems Division Best Student Paper Competition (2025)"
 
 - title: "A Stochastic Optimization Framework for Condition-Based Maintenance, Crew Management, and Spare Parts Logistics in Solar Energy Systems"
   type: journal
-  image: 
-  description: ""
   authors: "M.C. Sahin, S. Zhao, F. Qiu, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.renene.2026.125878
     display: "Renewable Energy (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "Accessibility-Aware Stochastic Optimization of Maintenance Scheduling and Vessel Logistics for Offshore Wind Farms"
   type: journal
-  image: 
-  description: ""
   authors: "M.C. Sahin, F. Ye, A.A. Ezzat, O.A. Kilic, M. Yildirim"
   link:
     url: https://doi.org/10.1109/tr.2026.3734892
     display: "IEEE Transactions on Reliability (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "Robust Condition-Based Fleet Operations & Maintenance: Integrating Multi-Asset Degradation Rate Interactions and Operations-Induced Degradation"
   type: journal
-  image: 
-  description: "What happens when a degrading asset speeds up the degradation of its neighbors? This paper gives the first fleet O&M model with decision-dependent degradation interactions, using robust optimization with condition-based uncertainty sets, tested on vibration data from rotating machinery."
   authors: "D. Altinpulluk, F. Fallahi, M. Yildirim, M.J. Feizollahi"
   link:
     url: https://doi.org/10.1080/24725854.2026.2624573
     display: "IISE Transactions 59(1) (2027)"
-  highlight: 1
-  news2: ""
 
 - title: "Sensor-Driven Predictive Vehicle Maintenance and Routing Problem with Time Windows"
   type: journal
-  image: 
-  description: "We bring sensor-driven failure predictions into vehicle routing with time windows, balancing premature against delayed maintenance. Our Iterative Alignment Method finds high-quality routes on large instances where a commercial solver finds none."
   authors: "I. Kazemian, B. Cavdar, M. Yildirim"
   link:
     url: https://doi.org/10.1080/24725854.2026.2646933
     display: "IISE Transactions (2026)"
-  highlight: 1
-  news2: ""
 
 - title: "AttenMfg: An Attention Network Based Optimization Framework for Sensor-Driven Operations & Maintenance in Manufacturing Systems"
   type: journal
-  image: 
-  description: "AttenMfg carries our attention-network approach to manufacturing, learning sensor-driven operations and maintenance decisions that weigh production throughput against failure risk instead of solving large mixed-integer programs online."
   authors: "I. Kazemian, M. Yildirim, P. Ramanan"
   link:
     url: https://doi.org/10.1016/j.ijpe.2026.110025
     display: "International Journal of Production Economics 298 (2026)"
-  highlight: 1
-  news2: ""
 
 - title: "Harnessing the Full Potential of RRAMs through Scalable and Distributed In-Memory Computing with Integrated Error Correction"
   type: journal
-  image: 
-  description: "MELISO+ is a full-stack, distributed framework for in-memory computing on RRAM devices. Its two-tier error correction cuts device-induced arithmetic errors by more than 90%, and distribution scales matrix computations beyond 65,000 x 65,000 with large gains in energy and latency."
   authors: "H.Q.N. Vo, M.T.R. Chowdhury, P. Ramanan, M. Yildirim, G. Tutuncuoglu"
   link:
     url: https://doi.org/10.1038/s44172-026-00654-z
     display: "Nature Communications Engineering 5 (2026)"
-  highlight: 1
-  news2: ""
 
 - title: "Robust Condition-Based Generation Maintenance: Balancing Operations and Start/Stop Cycling to Control Asset Degradation Rates"
   type: journal
-  image: 
-  description: ""
   authors: "D. Altinpulluk, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.ress.2025.111776
     display: "Reliability Engineering & System Safety (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "A Sensor-Driven Decision-Making Framework for Managing Degradation, Operations and Maintenance in Grid-tied PV Power Plants"
   type: journal
-  image: 
-  description: ""
   authors: "S. Karakaya, M. Yildirim"
   link:
     url: https://doi.org/10.35378/gujs.1774208
     display: "Gazi University Journal of Science (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "A Novel Sensor-Driven Framework for Preemptive Failure Detection in Energy Systems: Application to Photovoltaic Inverters"
   type: journal
-  image: 
-  description: ""
   authors: "M. Badfar, R.B. Chinnam, S. Zhao, F. Qiu, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.solener.2025.113554
     display: "Solar Energy 299 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Impact of Process Parameters on Material Extrusion (MEX) Performance and Quality of MEX-Produced Parts"
   type: journal
-  image: 
-  description: ""
   authors: "A. Alanazi, S. Karakaya, M. Yildirim, J.L. Rickli, G. Tutuncuoglu"
   link:
     url: https://doi.org/10.1007/s00170-025-16015-7
     display: "The International Journal of Advanced Manufacturing Technology 139 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Novelty Detection Framework for Monitoring Connected Vehicle Systems with Imperfect Data"
   type: journal
-  image: 
-  description: ""
   authors: "M. Badfar, M. Yildirim, R.B. Chinnam"
   link:
     url: https://doi.org/10.1080/00207543.2025.2484320
     display: "International Journal of Production Research 63(18) (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Self-Adaptive Production Performance Monitoring Framework under Different Operating Regimes"
   type: journal
-  image: 
-  description: ""
   authors: "J.P.J. Prioli, N.B. Altinpulluk, J.L. Rickli, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.jmsy.2025.02.011
     display: "Journal of Manufacturing Systems 80 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "A Maintenance Scheduling and Non-Full Vessel Routing Strategy for Offshore Wind Farms Considering Day-Ahead Environment Interval Forecasting"
   type: journal
-  image: 
-  description: ""
   authors: "G. Si, T. Xia, K. Zhang, N. Gebraeel, M. Yildirim, L. Xi"
   link:
     url: https://doi.org/10.1016/j.oceaneng.2025.120440
     display: "Ocean Engineering 321 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "IISE PG&E Energy Analytics Challenge 2024: Forecasting Day-Ahead Electricity Prices"
   type: journal
-  image: 
-  description: ""
   authors: "A.A. Ezzat, M. Mansouri, M. Yildirim, X. Fang"
   link:
     url: https://doi.org/10.1080/24725854.2024.2447049
     display: "IISE Transactions 58(1) (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "A Survey on Degradation Modeling, Prognosis, and Prognostics-Driven Maintenance in Wind Energy Systems"
   type: journal
-  image: 
-  description: ""
   authors: "N.B. Altinpulluk, D. Altinpulluk, M. Yildirim, S. Zhao, F. Qiu, A. Greco"
   link:
     url: https://doi.org/10.1016/j.rser.2024.115281
     display: "Renewable and Sustainable Energy Reviews 211 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "A Degradation-Based Stochastic Optimization Framework for Inspection and Maintenance in Marine Energy Systems"
   type: journal
-  image: 
-  description: ""
   authors: "M.C. Sahin, D. Altinpulluk, S. Zhao, F. Qiu, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.rser.2024.115275
     display: "Renewable and Sustainable Energy Reviews 212 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Catalyzing Deep Decarbonization with Federated Battery Diagnosis and Prognosis for Better Data Management in Energy Storage Systems"
   type: journal
-  image: 
-  description: "Instead of pooling raw battery data in one place, our federated model processes it locally and shares only model parameters, predicting battery health and lifetime while protecting data privacy and cutting communication load."
   authors: "N.B. Altinpulluk, D. Altinpulluk, P. Ramanan, N.H. Paulson, F. Qiu, S. Babinec, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.xcrp.2024.102215
     display: "Cell Reports Physical Science 5(10) (2024)"
-  highlight: 1
-  news2: ""
 
 - title: "State-of-Charge Estimation Across Battery Chemistries: A Novel Regression-Based Method and Insights from Unsupervised Domain Adaptation"
   type: journal
-  image: 
-  description: ""
   authors: "M. Badfar, M. Yildirim, R.B. Chinnam"
   link:
     url: https://doi.org/10.1016/j.jpowsour.2024.235760
     display: "Journal of Power Sources 628 (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Deep Learning-Based Failure Prognostic Model for PV Inverter Using Field Measurements"
   type: journal
-  image: 
-  description: ""
   authors: "L. Liu, Y. Luo, Z. Wang, F. Qiu, S. Zhao, M. Yildirim, R. Roychowdhury"
   link:
     url: https://doi.org/10.1109/tste.2024.3443234
     display: "IEEE Transactions on Sustainable Energy 15(4) (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "A Sensor-Driven Operations and Maintenance Planning Approach for Large-Scale Leased Manufacturing Systems"
   type: journal
-  image: 
-  description: ""
   authors: "S. Karakaya, M. Yildirim, N. Gebraeel, T. Xia"
   link:
     url: https://doi.org/10.1080/00207543.2024.2347564
     display: "International Journal of Production Research 62(24) (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "Joint Optimization of Maintenance and Production in Offshore Wind Farms: Balancing the Short- and Long-Term Needs of Wind Energy Operation"
   type: journal
-  image: 
-  description: ""
   authors: "P. Papadopoulos, F. Fallahi, M. Yildirim, A.A. Ezzat"
   link:
     url: https://doi.org/10.1109/tste.2023.3308473
     display: "IEEE Transactions on Sustainable Energy 15(2) (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "A Stochastic Programming Model for Jointly Optimizing Maintenance and Spare Parts Inventory for IoT Applications"
   type: journal
-  image: 
-  description: ""
   authors: "J. Shi, H. Rozas, M. Yildirim, N. Gebraeel"
   link:
     url: https://doi.org/10.1080/24725854.2022.2127164
     display: "IISE Transactions 55(4) (2023)"
-  highlight: 0
-  news2: ""
 
 - title: "A Chance-Constrained Optimization Framework for Wind Farms to Manage Fleet-Level Availability in Condition Based Maintenance and Operations"
   type: journal
-  image: 
-  description: ""
   authors: "F. Fallahi, I. Bakir, M. Yildirim, Z. Ye"
   link:
     url: https://doi.org/10.1016/j.rser.2022.112789
     display: "Renewable and Sustainable Energy Reviews 168 (2022)"
-  highlight: 0
-  news2: ""
 
 - title: "Differentially Private Decentralized Generator Maintenance and Operations for Power Networks"
   type: journal
-  image: 
-  description: ""
   authors: "P. Ramanan, M. Yildirim, N. Gebraeel, E. Chow"
   link:
     url: https://doi.org/10.1109/tcns.2022.3212632
     display: "IEEE Transactions on Control of Network Systems 10(2) (2022)"
-  highlight: 0
-  news2: ""
 
 - title: "Online System Prognostics with Ensemble Models and Evolving Clustering"
   type: journal
-  image: 
-  description: ""
   authors: "F. Tseng, D. Filev, M. Yildirim, R.B. Chinnam"
   link:
     url: https://doi.org/10.3390/machines11010040
     display: "Machines 11(1) (2022)"
-  highlight: 0
-  news2: ""
 
 - title: "Large-Scale Maintenance and Unit Commitment: A Decentralized Subgradient Approach"
   type: journal
-  image: 
-  description: ""
   authors: "P. Ramanan, M. Yildirim, N. Gebraeel, E. Chow"
   link:
     url: https://doi.org/10.1109/tpwrs.2021.3085493
     display: "IEEE Transactions on Power Systems 37(1) (2021)"
-  highlight: 0
-  news2: ""
 
 - title: "Predictive Multi-Microgrid Generation Maintenance: Formulation and Impact on Operations & Resilience"
   type: journal
-  image: 
-  description: ""
   authors: "F. Fallahi, M. Yildirim, J. Lin, C. Wang"
   link:
     url: https://doi.org/10.1109/tpwrs.2021.3066462
     display: "IEEE Transactions on Power Systems 36(6) (2021)"
-  highlight: 0
-  news2: ""
 
 - title: "An Integrated Optimization Framework for Multi-Component Predictive Analytics in Wind Farm Operations & Maintenance"
   type: journal
-  image: 
-  description: ""
   authors: "I. Bakir, M. Yildirim, E. Ursavas"
   link:
     url: https://doi.org/10.1016/j.rser.2020.110639
     display: "Renewable and Sustainable Energy Reviews 138 (2021)"
-  highlight: 0
-  news2: ""
 
 - title: "Optimal Multi-Type Inspection Policy for Systems with Imperfect Online Monitoring"
   type: journal
-  image: 
-  description: ""
   authors: "X. Liu, Q. Sun, Z. Ye, M. Yildirim"
   link:
     url: https://doi.org/10.1016/j.ress.2020.107335
     display: "Reliability Engineering & System Safety 207 (2021)"
-  highlight: 0
-  news2: ""
 
 - title: "Severity-Based Diagnosis for Vehicular Electric Systems with Multiple, Interacting Fault Modes"
   type: journal
-  image: 
-  description: ""
   authors: "B. Peters, M. Yildirim, N. Gebraeel, K. Paynabar"
   link:
     url: https://doi.org/10.1016/j.ress.2019.106605
     display: "Reliability Engineering & System Safety 195 (2020)"
-  highlight: 0
-  news2: ""
 
 - title: "Leveraging Predictive Analytics to Control and Coordinate Operations, Asset Loading and Maintenance"
   type: journal
-  image: 
-  description: ""
   authors: "M. Yildirim, N. Gebraeel, X.A. Sun"
   link:
     url: https://doi.org/10.1109/tpwrs.2019.2922380
     display: "IEEE Transactions on Power Systems 34(6) (2019)"
-  highlight: 0
-  news2: ""
 
 - title: "An Asynchronous, Decentralized Solution Framework for the Large Scale Unit Commitment Problem"
   type: journal
-  image: 
-  description: ""
   authors: "P. Ramanan, M. Yildirim, E. Chow, N. Gebraeel"
   link:
     url: https://doi.org/10.1109/tpwrs.2019.2909664
     display: "IEEE Transactions on Power Systems 34(5) (2019)"
-  highlight: 0
-  news2: ""
 
 - title: "Stochastic Optimization of Maintenance and Operations Schedules under Unexpected Failures"
   type: journal
-  image: 
-  description: ""
   authors: "B. Basciftci, S. Ahmed, N. Gebraeel, M. Yildirim"
   link:
     url: https://doi.org/10.1109/tpwrs.2018.2829175
     display: "IEEE Transactions on Power Systems 33(6) (2018)"
-  highlight: 0
-  news2: ""
 
 - title: "Integrated Predictive Analytics and Optimization for Opportunistic Maintenance and Operations in Wind Farms"
   type: journal
-  image: 
-  description: ""
   authors: "M. Yildirim, N. Gebraeel, X.A. Sun"
   link:
     url: https://doi.org/10.1109/tpwrs.2017.2666722
     display: "IEEE Transactions on Power Systems 32(6) (2017)"
-  highlight: 0
-  news2: ""
 
 - title: "Sensor-Driven Condition-Based Generator Maintenance Scheduling. Part 1: Maintenance Problem"
   type: journal
-  image: 
-  description: ""
   authors: "M. Yildirim, X.A. Sun, N. Gebraeel"
   link:
     url: https://doi.org/10.1109/tpwrs.2015.2506600
     display: "IEEE Transactions on Power Systems 31(6) (2016)"
-  highlight: 0
-  news2: ""
 
 - title: "Sensor-Driven Condition-Based Generator Maintenance Scheduling. Part 2: Integrating Operations"
   type: journal
-  image: 
-  description: ""
   authors: "M. Yildirim, X.A. Sun, N. Gebraeel"
   link:
     url: https://doi.org/10.1109/tpwrs.2015.2506604
     display: "IEEE Transactions on Power Systems 31(6) (2016)"
-  highlight: 0
-  news2: ""
 
 - title: "Accelerated Dual Method for Distributed Optimization: An Inexact-Gradient View of Local Updates"
   type: conference
-  image: 
-  description: ""
   authors: "J. Yang, Z. Zeng, L. Pan, M. Yildirim, F. Qiu"
   link:
     url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26de/yang26de.pdf
     display: "International Conference on Machine Learning (ICML) (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "A Comparative Survey of Immersive Learning for Operator, Maintenance, and Safety Training in Energy Systems"
   type: conference
-  image: 
-  description: ""
   authors: "N. Anjum, S. Masoud, M. Yildirim, F. Qiu"
   link:
     url: https://doi.org/10.46254/na11.20260151
     display: "IEOM North American Conference (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "From GPUs to RRAMs: Distributed In-Memory Primal-Dual Hybrid Gradient Method for Solving Large-Scale Linear Optimization Problems"
   type: conference
-  image: 
-  description: ""
   authors: "H.Q.N. Vo, M.T.R. Chowdhury, P. Ramanan, G. Tutuncuoglu, J. Yang, F. Qiu, M. Yildirim"
   link:
     url: https://doi.org/10.1137/1.9781611979022.2
     display: "SIAM Conference on Parallel Processing for Scientific Computing (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "Self-Supervised Representation Learning for Remaining Useful Life Prediction: A Taxonomy and Triplet-Loss Case Study"
   type: conference
-  image: 
-  description: ""
   authors: "M. Badfar, M. Yildirim, R.B. Chinnam"
   link:
     url: https://doi.org/10.36001/phmconf.2026.v18i1.5103
     display: "Annual Conference of the PHM Society (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "Evaluating the Impact of Semiconductor Workforce Training Workshop on Participant Awareness, Exposure, and Career Motivation"
   type: conference
-  image: 
-  description: ""
   authors: "S. Masoud, A. Moazzeni, M. Yildirim, G. Tutuncuoglu"
   link:
     url: https://doi.org/10.1109/mwscas53549.2025.11244582
     display: "IEEE International Midwest Symposium on Circuits and Systems (2025)"
-  highlight: 0
-  news2: ""
 
 - title: "Decision at First Sight: An Attention Network for Direct Maintenance Optimization from Sensor Data"
   type: conference
-  image: 
-  description: ""
   authors: "M. Badfar, I. Kazemian, R.B. Chinnam, M. Yildirim"
   link:
     url: https://doi.org/10.36001/phme.2026.v9i1.4956
     display: "PHM Society European Conference (2026)"
-  highlight: 0
-  news2: ""
 
 - title: "The Lynchpin of In-Memory Computing: A Benchmarking Framework for Vector-Matrix Multiplication in RRAMs"
   type: conference
-  image: 
-  description: ""
   authors: "M.T.R. Chowdhury, H.Q.N. Vo, P. Ramanan, M. Yildirim, G. Tutuncuoglu"
   link:
     url: https://doi.org/10.1109/icons62911.2024.00058
     display: "International Conference on Neuromorphic Systems (ICONS) (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "Adaptable and Generic Methods for Monitoring and Prognostics of Energy Assets"
   type: conference
-  image: 
-  description: ""
   authors: "M. Badfar, R.B. Chinnam, M. Yildirim"
   link:
     url: https://doi.org/10.36001/phmconf.2024.v16i1.4216
     display: "Annual Conference of the PHM Society (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "Enhancing Lithium-Ion Battery State-of-Charge Estimation Across Battery Types via Unsupervised Domain Adaptation"
   type: conference
-  image: 
-  description: ""
   authors: "M. Badfar, R.B. Chinnam, M. Yildirim"
   link:
     url: https://doi.org/10.36001/phme.2024.v8i1.4012
     display: "PHM Society European Conference (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "Data-Driven Assessment of Operational and Harsh Environmental Stress Factors for Solar Inverters Using Field Measurements"
   type: conference
-  image: 
-  description: ""
   authors: "L. Liu, Y. Luo, Z. Wang, F. Qiu, S. Zhao, M. Yildirim"
   link:
     url: https://doi.org/10.1109/pesgm51994.2024.10760274
     display: "IEEE PES General Meeting (2024)"
-  highlight: 0
-  news2: ""
 
 - title: "Leveraging High-Fidelity Sensor Data for Inverter Diagnostics: A Data-Driven Model using High-Temperature Accelerated Life Testing Data"
   type: conference
-  image: 
-  description: ""
   authors: "S. Karakaya, M. Yildirim, S. Zhao, F. Qiu, J.D. Flicker, B. Peters, Z. Wang"
   link:
     url: https://doi.org/10.1109/pvsc48320.2023.10359654
     display: "IEEE Photovoltaic Specialists Conference (PVSC) (2023)"
-  highlight: 0
-  news2: ""
 
 - title: "Asynchronous Decentralized Framework for Unit Commitment in Power Systems"
   type: conference
-  image: 
-  description: ""
   authors: "P. Ramanan, M. Yildirim, E. Chow, N. Gebraeel"
   link:
     url: https://doi.org/10.1016/j.procs.2017.05.038
     display: "International Conference on Computational Science (ICCS) (2017)"
-  highlight: 0
-  news2: ""

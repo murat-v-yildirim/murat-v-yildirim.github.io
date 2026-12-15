@@ -15,7 +15,7 @@ permalink: /publications/
 
 {% for publi in site.data.publist %}{% if publi.type == "journal" %}
   {{ publi.title }} <br />
-  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}{% if publi.news2 and publi.news2 != "" %}<br /><span class="text-danger">{{ publi.news2 }}</span>{% endif %}
+  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
 {% endif %}{% endfor %}
 
@@ -23,7 +23,7 @@ permalink: /publications/
 
 {% for publi in site.data.publist %}{% if publi.type == "conference" %}
   {{ publi.title }} <br />
-  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}{% if publi.news2 and publi.news2 != "" %}<br /><span class="text-danger">{{ publi.news2 }}</span>{% endif %}
+  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
 {% endif %}{% endfor %}
 
@@ -31,7 +31,7 @@ permalink: /publications/
 
 {% for publi in site.data.publist %}{% if publi.type == "working" %}
   {{ publi.title }} <br />
-  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}{% if publi.news2 and publi.news2 != "" %}<br /><span class="text-danger">{{ publi.news2 }}</span>{% endif %}
+  <em>{{ publi.authors }} </em><br />{% if publi.link.url and publi.link.url != "" %}<a href="{{ publi.link.url }}">{{ publi.link.display }}</a>{% else %}{{ publi.link.display }}{% endif %}
 
 {% endif %}{% endfor %}
 
