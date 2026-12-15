@@ -8,3 +8,27 @@
   education2: MSc in Industrial Engineering, Georgia Institute of Technology
   education3: MSc in Healthcare Systems Engineering, Lehigh University
   education4:
+
+- name: Farnaz Fallahi
+  photo: Farnaz.png
+  duration: PhD, now Researcher at TD Bank
+  info: PhD Student
+  email:
+  number_educ: 0
+  education1:
+
+- name: Nur Banu Altinpulluk
+  photo: NurBanu.png
+  duration: PhD, now Researcher at JP Morgan
+  info: PhD Student
+  email:
+  number_educ: 0
+  education1:
+
+- name: Abdullah Alanazi
+  photo: Abdullah.png
+  duration: PhD, now with the Saudi Arabian Government
+  info: PhD Student
+  email:
+  number_educ: 0
+  education1:

@@ -1,21 +1,3 @@
-- name: Farnaz Fallahi
-  photo: Farnaz.png
-  info: PhD Student, started Aug 2018
-  email: farnaz.fallahi@wayne.edu
-  number_educ: 3
-  education1: Focus Area - Prognostics, Energy Systems Modeling, Large-Scale Optimization
-  education2: MSc in Industrial & Systems Engineering, Sharif University of Technology, Iran
-  education3: BSc in Pure Mathematics, Amirkabir University of Technology, Iran
-
-- name: Nur Banu Altinpulluk
-  photo: NurBanu.png
-  info: PhD Student, started Aug 2019
-  email: nurbanu@wayne.edu
-  number_educ: 3
-  education1: Focus Area - Prognostics, Deep Learning, Interface of Machine Learning and Optimization
-  education2: MSc in Industrial Engineering, Middle East Technical University, Turkey
-  education3: BSc in Industrial Engineering, Middle East Technical University, Turkey
-
 - name: Deniz Altinpulluk
   photo: Deniz.png
   info: PhD Student, started Aug 2019
@@ -25,19 +7,17 @@
   education2: MSc in Industrial Engineering, Middle East Technical University, Turkey
   education3: BSc in Industrial Engineering, Middle East Technical University, Turkey
 
-- name: Abdullah Alanazi
-  photo: Abdullah.png
-  info: PhD Student, started Aug 2019
-  email: ep8281@wayne.edu
-  number_educ: 3
-  education1: Focus Area - Prognostics, Energy Efficiency, Manufacturing Systems
-  education2: MSc in Industrial Engineering, Wayne State University
-  education3: BSc in Mechanical Engineering, College of Technology at Riyadh, Saudi Arabia
+- name: Mohammad Badfar
+  photo:
+  info: PhD Candidate, co-advised with Ratna Babu Chinnam
+  email: mohammadbadfar@wayne.edu
+  number_educ: 1
+  education1: Focus Area - Adaptive AI for Condition-Based Maintenance, Attention-Based Maintenance Optimization, Battery and PV Prognostics, Transfer Learning
 
 - name: Iman Kazemian
   photo: Iman.png
-  info: PhD Student, starting Aug 2022
-  email: deniz@wayne.edu
+  info: PhD Student, started Aug 2022
+  email:
   number_educ: 3
   education1: Focus Area - Prognostics, Optimization, Mobility Systems
   education2: MSc in Industrial Engineering, Sharif University of Technology, Iran
@@ -45,19 +25,23 @@
 
 - name: Muhammet Ceyhan Sahin
   photo: Ceyhan.jpg
-  info: PhD Student, starting Aug 2022
+  info: PhD Student, started Aug 2022
   email: ceyhan@wayne.edu
   number_educ: 3
   education1: Focus Area - Prognostics, Large-Scale Optimization, Wind Energy
   education2: MSc in Industrial Engineering, Middle East Technical University, Turkey
   education3: BSc in Industrial Engineering, Middle East Technical University, Turkey
 
-- name: "This could be you !"
-  photo: rock.jpg
-  info: See <a href="http://www.allanlab.org/vacancies">openings</a> for more info
-  email: milan.allan@gmail.com
+- name: Beril Akkaya
+  photo:
+  info: PhD Student, started Winter 2025
+  email:
   number_educ: 0
   education1:
-  education2:
-  education3:
-  education4:
+
+- name: "This could be you !"
+  photo: rock.jpg
+  info: See <a href="/vacancies">openings</a> for more info
+  email: murat@wayne.edu
+  number_educ: 0
+  education1:
