@@ -11,7 +11,7 @@ permalink: /team/
  **We may be  looking for new PhD students, and Postdocs to join the team** [(see openings)]({{ site.url }}{{ site.baseurl }}/vacancies) **!**
 
 
-Jump to [pi](#pi), [postdoctoral fellows](#postdoctoral-fellows), [phd students](#phd-students), [master and bachelor students](#master-and-bachelor-students), [alumni](#alumni)
+Jump to [pi](#pi), [phd students](#phd-students), [master and bachelor students](#master-and-bachelor-students), [alumni](#alumni)
 
 ## PI
 
@@ -63,6 +63,7 @@ Jump to [pi](#pi), [postdoctoral fellows](#postdoctoral-fellows), [phd students]
 {% endfor %}
 
 
+{% if site.data.postdocs and site.data.postdocs.size > 0 %}
 ## Postdoctoral Fellows
 {% assign number_printed = 0 %}
 {% for member in site.data.postdocs %}
@@ -123,6 +124,7 @@ Jump to [pi](#pi), [postdoctoral fellows](#postdoctoral-fellows), [phd students]
 {% assign even_odd = number_printed | modulo: 2 %}
 {% if even_odd == 1 %}
 </div>
+{% endif %}
 {% endif %}
 
 ## PhD Students
